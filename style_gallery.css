@@ -1,0 +1,120 @@
+body{
+  background-color: #FFF8FA;  
+  margin: 0;
+  padding: 0;
+}
+.nvbar{
+    
+    height: 100px;
+    width: 100%;
+    
+    display: flex;
+    justify-content:space-between;
+background-color: #FFF8FA;
+ box-shadow: 0 4px 12px #e4b5bf;
+
+margin-bottom: 0px;
+
+
+}
+ul{
+display: flex;
+gap: 40px;
+margin-top: 32px;}
+
+li a{
+    text-decoration: none;
+     color: #4e3c43;
+ font-family: 'Poppins', sans-serif;
+     
+}
+li{
+    list-style: none;
+   
+}
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);/* لاني محدده اربع قياسات ف  اصر قياس رح يحققو الافتراضي*/
+    gap: 15px;
+   
+}
+
+.gallery img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 8px;
+}
+a:hover{
+   color: #D9577B;
+   pointer-events: all;
+  
+}
+@media (min-width: 440px) {
+   .img_logo_imghtml{
+    display: none;
+   }
+   .card1_about{
+    min-width: 280px;
+   }
+   
+ 
+}
+
+/* من550 ل 700*/
+@media (min-width: 450px) {
+    .page1{
+    margin-left: 38px;
+    color: #D9577B;
+   }
+}
+@media (min-width: 550px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+   .img_logo_imghtml{
+    display:block;
+   }
+   .page1{
+    margin-left: 100px;
+    color: #D9577B;
+   }
+}
+
+/* من700 ل 900*/
+@media (min-width: 700px) {
+    .gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* من 900ل اكبر شي*/
+@media (min-width: 900px) {
+    .gallery {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    
+}
+
+
+
+
+.subtitle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.subtitle::before,
+.subtitle::after {
+    content: "";
+    width: 150px;
+    height: 2px;
+    background-color: #F5D5DC;
+}
+
+.gallery img{ cursor: pointer; }
+
+
+
